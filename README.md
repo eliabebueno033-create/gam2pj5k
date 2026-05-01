@@ -1,2 +1,26 @@
-# gam2pj5k
-cria um loja de ecomerce estilo mercado livre com varios pro
+# cria um loja de ecomerce estilo mercado livre com varios pro
+
+Site criado com **Couder** — gerador de sites por IA da Matrix Chats.
+
+## Live
+
+https://eliabebueno033-create.github.io/gam2pj5k/
+
+## Desenvolvimento
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+O output vai para a pasta `dist/` e é publicado automaticamente no GitHub Pages via Actions.
+
+---
+
+Gerado por [Matrix Chats](https://matrixchats.com).
